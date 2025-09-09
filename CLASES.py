@@ -157,3 +157,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+w=Paciente()
+w.AsignarNombre("pedro perez")
+print(w.verNombre())
